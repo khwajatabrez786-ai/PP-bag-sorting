@@ -1,0 +1,39 @@
+{
+  "original": "upload_20260305_152139_triangle_044.jpg",
+  "label": "triangle",
+  "confidence": 1.0,
+  "timestamp": "20260305_152140",
+  "source": "uploaded",
+  "details": {
+    "num_triangles": 3,
+    "best_confidence": 1.0,
+    "triangle_types": [
+      "Scalene Acute",
+      "Scalene Acute",
+      "Scalene Acute"
+    ],
+    "validation": {
+      "confidence": 1.0,
+      "type": "Scalene Acute",
+      "vertices": 3,
+      "area": 1836.0,
+      "perimeter": 201.50726456734787,
+      "sides": [
+        77.41446893184762,
+        54.0,
+        70.09279563550022
+      ],
+      "angles": [
+        42.58763534088667,
+        61.44860812703981,
+        75.96375653207352
+      ],
+      "rules_passed": [
+        "\u2713 Exactly 3 vertices",
+        "\u2713 Triangle inequality satisfied",
+        "\u2713 Area = 1836 pixels\u00b2"
+      ],
+      "num_triangles": 3
+    }
+  }
+}

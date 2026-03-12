@@ -1,0 +1,32 @@
+{
+  "original": "upload_20260305_151328_triangle_001.jpg",
+  "label": "not_triangle",
+  "confidence": 0.0,
+  "timestamp": "20260305_151804",
+  "source": "uploaded",
+  "details": {
+    "num_shapes": 20,
+    "vertex_counts": [
+      6,
+      4,
+      11,
+      12,
+      12,
+      12,
+      10,
+      5,
+      14,
+      6,
+      12,
+      12,
+      14,
+      10,
+      14,
+      4,
+      12,
+      13,
+      12,
+      9
+    ]
+  }
+}

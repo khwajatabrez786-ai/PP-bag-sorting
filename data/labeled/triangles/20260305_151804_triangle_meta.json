@@ -1,0 +1,17 @@
+{
+  "original": "upload_20260305_151328_triangle_002.jpg",
+  "label": "triangle",
+  "confidence": 1.0,
+  "timestamp": "20260305_151804",
+  "source": "uploaded",
+  "details": {
+    "num_triangles": 1,
+    "best_confidence": 1.0,
+    "triangle_types": [
+      "Scalene Obtuse"
+    ],
+    "validation": {
+      "is_triangle": true,
+      "confidence": 1.0,
+      "vertices": 3,
+      "approx_contour": 

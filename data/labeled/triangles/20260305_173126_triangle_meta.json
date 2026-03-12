@@ -1,0 +1,37 @@
+{
+  "original": "triangle_004.jpg",
+  "label": "triangle",
+  "confidence": 1.0,
+  "timestamp": "20260305_173126",
+  "source": "uploaded",
+  "details": {
+    "num_triangles": 1,
+    "best_confidence": 1.0,
+    "triangle_types": [
+      "Scalene Obtuse"
+    ],
+    "validation": {
+      "confidence": 1.0,
+      "type": "Scalene Obtuse",
+      "vertices": 3,
+      "area": 247.5,
+      "perimeter": 124.36898784255308,
+      "sides": [
+        9.219544457292887,
+        55.94640292279746,
+        59.20304046246274
+      ],
+      "angles": [
+        65.07822947741478,
+        106.326853510565,
+        8.594917012020254
+      ],
+      "rules_passed": [
+        "\u2713 Exactly 3 vertices",
+        "\u2713 Triangle inequality satisfied",
+        "\u2713 Area = 248 pixels\u00b2"
+      ],
+      "num_triangles": 1
+    }
+  }
+}

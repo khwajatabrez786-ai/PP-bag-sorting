@@ -1,0 +1,7 @@
+[
+  {
+    "timestamp": "2026-03-05T17:36:12.271762",
+    "model": "model_20260305_173612.pkl",
+    "stats": {
+      "total_samples": 203,
+      "triangles": 

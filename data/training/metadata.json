@@ -1,0 +1,547 @@
+[
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 4
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 4
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 11
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 9
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 10
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 4
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 11
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 9
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 10
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 4
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 11
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 9
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 10
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 4
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 11
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 9
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 10
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 4
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 4
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 11
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 9
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 10
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 4
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 11
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 9
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 10
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 4
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 11
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 9
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 10
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 4
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 11
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 9
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 10
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 6
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 8
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  },
+  {
+    "type": "Triangle",
+    "confidence": 1.0,
+    "vertices": 7
+  }
+]

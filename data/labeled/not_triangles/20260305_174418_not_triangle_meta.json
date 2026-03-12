@@ -1,0 +1,26 @@
+{
+  "original": "capture_20260305_174416.jpg",
+  "label": "not_triangle",
+  "confidence": 0.0,
+  "timestamp": "20260305_174418",
+  "source": "camera",
+  "details": {
+    "num_shapes": 14,
+    "vertex_counts": [
+      7,
+      5,
+      6,
+      12,
+      7,
+      7,
+      6,
+      5,
+      4,
+      6,
+      8,
+      6,
+      7,
+      11
+    ]
+  }
+}

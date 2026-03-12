@@ -1,0 +1,35 @@
+{
+  "original": "triangle_005.jpg",
+  "label": "not_triangle",
+  "confidence": 0.0,
+  "timestamp": "20260305_173126",
+  "source": "uploaded",
+  "details": {
+    "num_shapes": 23,
+    "vertex_counts": [
+      6,
+      6,
+      8,
+      6,
+      7,
+      11,
+      13,
+      8,
+      12,
+      5,
+      7,
+      10,
+      12,
+      14,
+      8,
+      12,
+      5,
+      4,
+      6,
+      12,
+      11,
+      7,
+      8
+    ]
+  }
+}

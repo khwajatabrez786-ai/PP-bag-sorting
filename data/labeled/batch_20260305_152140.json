@@ -1,0 +1,1821 @@
+{
+  "date": "2026-03-05T15:21:40.508237",
+  "source": "uploaded",
+  "total": 50,
+  "triangles": 13,
+  "non_triangles": 37,
+  "results": [
+    {
+      "original": "upload_20260305_152139_triangle_000.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152139",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 21,
+        "vertex_counts": [
+          4,
+          12,
+          11,
+          12,
+          8,
+          5,
+          4,
+          14,
+          6,
+          5,
+          12,
+          13,
+          14,
+          5,
+          7,
+          5,
+          5,
+          9,
+          13,
+          12,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_001.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152139",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 20,
+        "vertex_counts": [
+          6,
+          4,
+          11,
+          12,
+          12,
+          12,
+          10,
+          5,
+          14,
+          6,
+          12,
+          12,
+          14,
+          10,
+          14,
+          4,
+          12,
+          13,
+          12,
+          9
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_002.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152139",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Obtuse"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Obtuse",
+          "vertices": 3,
+          "area": 5753.5,
+          "perimeter": 584.0187121268893,
+          "sides": [
+            56.08029957123981,
+            246.48326515201796,
+            281.4551474036316
+          ],
+          "angles": [
+            46.80474254669631,
+            123.64753169154251,
+            9.547725761761155
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 5754 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_003.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152139",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 3,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Obtuse",
+          "Scalene Obtuse",
+          "Scalene Obtuse"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Obtuse",
+          "vertices": 3,
+          "area": 1603.0,
+          "perimeter": 364.3434557812565,
+          "sides": [
+            54.20332093147061,
+            130.08458786497346,
+            180.05554698481245
+          ],
+          "angles": [
+            19.177561540141976,
+            152.95525415176712,
+            7.867184308090942
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 1603 pixels\u00b2"
+          ],
+          "num_triangles": 3
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_004.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152139",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Obtuse"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Obtuse",
+          "vertices": 3,
+          "area": 247.5,
+          "perimeter": 124.36898784255308,
+          "sides": [
+            9.219544457292887,
+            55.94640292279746,
+            59.20304046246274
+          ],
+          "angles": [
+            65.07822947741478,
+            106.326853510565,
+            8.594917012020254
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 248 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_005.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152139",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 23,
+        "vertex_counts": [
+          6,
+          6,
+          8,
+          6,
+          7,
+          11,
+          13,
+          8,
+          12,
+          5,
+          7,
+          10,
+          12,
+          14,
+          8,
+          12,
+          5,
+          4,
+          6,
+          12,
+          11,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_006.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152139",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 13,
+        "vertex_counts": [
+          5,
+          5,
+          9,
+          8,
+          5,
+          4,
+          5,
+          8,
+          5,
+          4,
+          6,
+          7,
+          12
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_007.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152139",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Acute"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Acute",
+          "vertices": 3,
+          "area": 32150.5,
+          "perimeter": 827.7849756827604,
+          "sides": [
+            251.9622987670973,
+            266.73207531153804,
+            309.09060160412514
+          ],
+          "angles": [
+            55.65452015121232,
+            73.0911392902732,
+            51.254340558514485
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 32150 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_008.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152139",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 22,
+        "vertex_counts": [
+          6,
+          12,
+          11,
+          12,
+          8,
+          8,
+          12,
+          10,
+          14,
+          7,
+          12,
+          12,
+          12,
+          8,
+          4,
+          14,
+          7,
+          13,
+          8,
+          14,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_009.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152139",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 14,
+        "vertex_counts": [
+          8,
+          5,
+          4,
+          6,
+          10,
+          8,
+          10,
+          5,
+          9,
+          12,
+          7,
+          8,
+          9,
+          7
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_010.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 16,
+        "vertex_counts": [
+          8,
+          7,
+          5,
+          7,
+          7,
+          4,
+          7,
+          8,
+          6,
+          5,
+          8,
+          6,
+          7,
+          9,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_011.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Obtuse"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Obtuse",
+          "vertices": 3,
+          "area": 465.5,
+          "perimeter": 220.52564500679898,
+          "sides": [
+            9.055385138137417,
+            104.69479452198185,
+            106.77546534667971
+          ],
+          "angles": [
+            74.33949339536932,
+            100.88324444522156,
+            4.777262159409115
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 466 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_012.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 28,
+        "vertex_counts": [
+          7,
+          6,
+          12,
+          8,
+          5,
+          10,
+          12,
+          12,
+          10,
+          8,
+          8,
+          4,
+          11,
+          5,
+          12,
+          11,
+          12,
+          6,
+          9,
+          14,
+          7,
+          7,
+          9,
+          5,
+          12,
+          11,
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_013.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 25,
+        "vertex_counts": [
+          6,
+          6,
+          6,
+          10,
+          11,
+          12,
+          12,
+          12,
+          8,
+          14,
+          12,
+          10,
+          5,
+          12,
+          12,
+          12,
+          12,
+          5,
+          14,
+          7,
+          9,
+          9,
+          14,
+          12,
+          7
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_014.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 30,
+        "vertex_counts": [
+          7,
+          6,
+          8,
+          10,
+          5,
+          6,
+          10,
+          12,
+          13,
+          9,
+          7,
+          4,
+          7,
+          7,
+          7,
+          10,
+          12,
+          12,
+          8,
+          10,
+          8,
+          9,
+          6,
+          6,
+          12,
+          12,
+          12,
+          13,
+          9,
+          9
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_015.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 22,
+        "vertex_counts": [
+          7,
+          7,
+          10,
+          6,
+          10,
+          4,
+          8,
+          8,
+          7,
+          9,
+          10,
+          12,
+          9,
+          6,
+          7,
+          8,
+          7,
+          6,
+          10,
+          7,
+          8,
+          7
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_016.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 18,
+        "vertex_counts": [
+          7,
+          9,
+          8,
+          5,
+          6,
+          8,
+          9,
+          9,
+          7,
+          6,
+          6,
+          11,
+          6,
+          9,
+          7,
+          7,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_017.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 28,
+        "vertex_counts": [
+          7,
+          6,
+          10,
+          7,
+          10,
+          8,
+          7,
+          8,
+          5,
+          8,
+          11,
+          7,
+          6,
+          12,
+          10,
+          6,
+          13,
+          8,
+          10,
+          6,
+          5,
+          7,
+          7,
+          10,
+          12,
+          12,
+          11,
+          9
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_018.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 22,
+        "vertex_counts": [
+          8,
+          8,
+          8,
+          11,
+          10,
+          13,
+          8,
+          6,
+          7,
+          8,
+          11,
+          12,
+          12,
+          8,
+          9,
+          8,
+          10,
+          8,
+          12,
+          12,
+          10,
+          9
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_019.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 26,
+        "vertex_counts": [
+          6,
+          9,
+          11,
+          9,
+          11,
+          11,
+          12,
+          8,
+          6,
+          5,
+          10,
+          9,
+          10,
+          11,
+          12,
+          7,
+          4,
+          6,
+          5,
+          8,
+          10,
+          12,
+          12,
+          12,
+          13,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_020.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 25,
+        "vertex_counts": [
+          11,
+          8,
+          9,
+          11,
+          11,
+          12,
+          8,
+          6,
+          5,
+          7,
+          10,
+          9,
+          10,
+          11,
+          12,
+          8,
+          7,
+          6,
+          11,
+          9,
+          12,
+          12,
+          12,
+          11,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_021.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 26,
+        "vertex_counts": [
+          7,
+          12,
+          4,
+          11,
+          11,
+          11,
+          12,
+          8,
+          6,
+          4,
+          7,
+          5,
+          10,
+          10,
+          11,
+          12,
+          7,
+          5,
+          10,
+          5,
+          9,
+          12,
+          12,
+          12,
+          13,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_022.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 29,
+        "vertex_counts": [
+          7,
+          5,
+          6,
+          10,
+          11,
+          11,
+          12,
+          8,
+          6,
+          5,
+          4,
+          7,
+          6,
+          6,
+          7,
+          10,
+          11,
+          12,
+          9,
+          5,
+          4,
+          6,
+          8,
+          8,
+          12,
+          12,
+          12,
+          13,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_023.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 28,
+        "vertex_counts": [
+          8,
+          8,
+          5,
+          7,
+          11,
+          11,
+          11,
+          8,
+          7,
+          8,
+          7,
+          5,
+          5,
+          11,
+          12,
+          12,
+          8,
+          7,
+          7,
+          8,
+          9,
+          9,
+          6,
+          12,
+          12,
+          12,
+          13,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_024.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 30,
+        "vertex_counts": [
+          7,
+          11,
+          6,
+          9,
+          12,
+          9,
+          11,
+          13,
+          8,
+          6,
+          6,
+          6,
+          7,
+          10,
+          10,
+          9,
+          10,
+          12,
+          12,
+          8,
+          9,
+          6,
+          4,
+          5,
+          6,
+          10,
+          12,
+          9,
+          12,
+          13
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_025.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 40,
+        "vertex_counts": [
+          8,
+          6,
+          6,
+          9,
+          8,
+          7,
+          8,
+          9,
+          9,
+          10,
+          5,
+          7,
+          6,
+          6,
+          11,
+          6,
+          9,
+          9,
+          7,
+          9,
+          9,
+          11,
+          13,
+          8,
+          6,
+          7,
+          5,
+          9,
+          7,
+          8,
+          10,
+          9,
+          4,
+          10,
+          9,
+          7,
+          10,
+          12,
+          12,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_026.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 22,
+        "vertex_counts": [
+          7,
+          9,
+          6,
+          6,
+          11,
+          10,
+          5,
+          6,
+          7,
+          11,
+          11,
+          8,
+          10,
+          4,
+          5,
+          10,
+          5,
+          7,
+          10,
+          11,
+          12,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_027.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 23,
+        "vertex_counts": [
+          8,
+          8,
+          6,
+          12,
+          10,
+          5,
+          7,
+          8,
+          6,
+          8,
+          11,
+          12,
+          13,
+          8,
+          6,
+          5,
+          7,
+          5,
+          5,
+          10,
+          11,
+          12,
+          10
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_028.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 13,
+        "vertex_counts": [
+          8,
+          8,
+          12,
+          12,
+          6,
+          7,
+          8,
+          14,
+          14,
+          5,
+          13,
+          11,
+          5
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_029.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Obtuse"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Obtuse",
+          "vertices": 3,
+          "area": 1058.0,
+          "perimeter": 352.0343962245728,
+          "sides": [
+            61.814237842102365,
+            115.11733144926528,
+            175.10282693320517
+          ],
+          "angles": [
+            11.273597709037988,
+            162.70073305861706,
+            6.0256692323449625
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 1058 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_030.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Obtuse"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Obtuse",
+          "vertices": 3,
+          "area": 5555.0,
+          "perimeter": 532.4602656818408,
+          "sides": [
+            49.24428900898052,
+            233.1179958733345,
+            250.09798079952586
+          ],
+          "angles": [
+            64.43364825426688,
+            104.58097881382994,
+            10.985372931903175
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 5555 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_031.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Obtuse"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Obtuse",
+          "vertices": 3,
+          "area": 4316.5,
+          "perimeter": 492.4336420128592,
+          "sides": [
+            41.6293165929973,
+            217.44194627532195,
+            233.36237914453991
+          ],
+          "angles": [
+            62.70431622555556,
+            107.50015427151315,
+            9.795529502931277
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 4316 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_032.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Acute"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Acute",
+          "vertices": 3,
+          "area": 25544.5,
+          "perimeter": 744.8163622663794,
+          "sides": [
+            274.5050090617656,
+            204.47493733951845,
+            265.8364158650955
+          ],
+          "angles": [
+            44.43536100181537,
+            65.53306655622352,
+            70.0315724419611
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 25544 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_033.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Obtuse"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Obtuse",
+          "vertices": 3,
+          "area": 760.0,
+          "perimeter": 155.21739810960833,
+          "sides": [
+            68.00735254367721,
+            63.12685640834652,
+            24.08318915758459
+          ],
+          "angles": [
+            68.13362934022145,
+            20.73567970854057,
+            91.13069095123798
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 760 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_034.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Obtuse"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Obtuse",
+          "vertices": 3,
+          "area": 4905.5,
+          "perimeter": 518.8422351604177,
+          "sides": [
+            44.77722635447622,
+            228.72035327010144,
+            245.34465553584002
+          ],
+          "angles": [
+            63.26001822608127,
+            106.67084391165729,
+            10.069137862261464
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 4906 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_035.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Obtuse"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Obtuse",
+          "vertices": 3,
+          "area": 279.0,
+          "perimeter": 145.21361611120764,
+          "sides": [
+            12.806248474865697,
+            61.40032573203501,
+            71.00704190430693
+          ],
+          "angles": [
+            37.85287879898771,
+            134.79390096261588,
+            7.35322023839646
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 279 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_036.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 25,
+        "vertex_counts": [
+          6,
+          4,
+          8,
+          9,
+          12,
+          12,
+          12,
+          4,
+          9,
+          14,
+          5,
+          4,
+          7,
+          8,
+          12,
+          12,
+          12,
+          12,
+          6,
+          4,
+          7,
+          10,
+          12,
+          14,
+          12
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_037.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 18,
+        "vertex_counts": [
+          7,
+          5,
+          5,
+          6,
+          12,
+          9,
+          4,
+          9,
+          14,
+          6,
+          5,
+          12,
+          9,
+          14,
+          6,
+          7,
+          12,
+          7
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_038.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 32,
+        "vertex_counts": [
+          6,
+          4,
+          6,
+          7,
+          12,
+          11,
+          12,
+          12,
+          11,
+          4,
+          8,
+          8,
+          8,
+          6,
+          5,
+          8,
+          12,
+          12,
+          11,
+          12,
+          5,
+          11,
+          9,
+          14,
+          6,
+          5,
+          12,
+          13,
+          14,
+          5,
+          5,
+          14
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_039.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 32,
+        "vertex_counts": [
+          4,
+          8,
+          6,
+          10,
+          11,
+          12,
+          10,
+          8,
+          12,
+          13,
+          7,
+          4,
+          4,
+          4,
+          7,
+          12,
+          12,
+          12,
+          4,
+          12,
+          4,
+          14,
+          5,
+          5,
+          4,
+          6,
+          12,
+          8,
+          14,
+          4,
+          9,
+          14
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_040.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 24,
+        "vertex_counts": [
+          6,
+          7,
+          5,
+          4,
+          12,
+          12,
+          6,
+          8,
+          15,
+          12,
+          7,
+          8,
+          9,
+          5,
+          12,
+          12,
+          5,
+          4,
+          14,
+          9,
+          12,
+          12,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_041.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 26,
+        "vertex_counts": [
+          7,
+          6,
+          12,
+          12,
+          12,
+          8,
+          8,
+          10,
+          10,
+          14,
+          7,
+          9,
+          7,
+          12,
+          12,
+          12,
+          7,
+          4,
+          14,
+          4,
+          6,
+          13,
+          8,
+          14,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_042.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 16,
+        "vertex_counts": [
+          4,
+          4,
+          12,
+          6,
+          12,
+          6,
+          6,
+          12,
+          6,
+          4,
+          14,
+          6,
+          5,
+          12,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_043.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 30,
+        "vertex_counts": [
+          7,
+          8,
+          5,
+          6,
+          11,
+          12,
+          12,
+          8,
+          9,
+          7,
+          5,
+          11,
+          7,
+          6,
+          10,
+          12,
+          12,
+          12,
+          11,
+          7,
+          6,
+          12,
+          5,
+          6,
+          6,
+          12,
+          12,
+          12,
+          4,
+          14
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_044.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_triangles": 3,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Acute",
+          "Scalene Acute",
+          "Scalene Acute"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Acute",
+          "vertices": 3,
+          "area": 1836.0,
+          "perimeter": 201.50726456734787,
+          "sides": [
+            77.41446893184762,
+            54.0,
+            70.09279563550022
+          ],
+          "angles": [
+            42.58763534088667,
+            61.44860812703981,
+            75.96375653207352
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 1836 pixels\u00b2"
+          ],
+          "num_triangles": 3
+        }
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_045.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 28,
+        "vertex_counts": [
+          6,
+          8,
+          5,
+          10,
+          12,
+          12,
+          10,
+          8,
+          9,
+          6,
+          5,
+          8,
+          5,
+          12,
+          12,
+          12,
+          8,
+          9,
+          14,
+          11,
+          4,
+          5,
+          5,
+          5,
+          12,
+          11,
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_046.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 24,
+        "vertex_counts": [
+          7,
+          8,
+          10,
+          11,
+          12,
+          11,
+          8,
+          8,
+          6,
+          9,
+          12,
+          12,
+          12,
+          8,
+          9,
+          14,
+          13,
+          6,
+          8,
+          9,
+          12,
+          10,
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_047.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 21,
+        "vertex_counts": [
+          6,
+          10,
+          10,
+          10,
+          8,
+          10,
+          7,
+          7,
+          5,
+          11,
+          6,
+          9,
+          11,
+          6,
+          6,
+          7,
+          6,
+          9,
+          6,
+          6,
+          4
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_048.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 29,
+        "vertex_counts": [
+          7,
+          4,
+          7,
+          6,
+          10,
+          11,
+          12,
+          12,
+          8,
+          10,
+          8,
+          6,
+          4,
+          4,
+          6,
+          12,
+          12,
+          12,
+          8,
+          9,
+          12,
+          5,
+          5,
+          6,
+          12,
+          11,
+          12,
+          4,
+          14
+        ]
+      }
+    },
+    {
+      "original": "upload_20260305_152139_triangle_049.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_152140",
+      "source": "uploaded",
+      "details": {
+        "num_shapes": 14,
+        "vertex_counts": [
+          7,
+          5,
+          6,
+          4,
+          6,
+          4,
+          9,
+          4,
+          6,
+          5,
+          4,
+          4,
+          4,
+          14
+        ]
+      }
+    }
+  ]
+}

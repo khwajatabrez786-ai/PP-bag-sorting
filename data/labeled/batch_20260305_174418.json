@@ -1,0 +1,303 @@
+{
+  "date": "2026-03-05T17:44:18.152419",
+  "source": "camera",
+  "total": 10,
+  "triangles": 3,
+  "non_triangles": 7,
+  "results": [
+    {
+      "original": "capture_20260305_174350.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_174417",
+      "source": "camera",
+      "details": {
+        "num_shapes": 13,
+        "vertex_counts": [
+          4,
+          6,
+          6,
+          6,
+          11,
+          7,
+          7,
+          6,
+          7,
+          7,
+          9,
+          7,
+          6
+        ]
+      }
+    },
+    {
+      "original": "capture_20260305_174357.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_174418",
+      "source": "camera",
+      "details": {
+        "num_triangles": 2,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Acute",
+          "Equilateral Acute"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Acute",
+          "vertices": 3,
+          "area": 36576.0,
+          "perimeter": 876.8376024495226,
+          "sides": [
+            316.80909077865806,
+            280.14282071829007,
+            279.8856909525744
+          ],
+          "angles": [
+            55.58732131823713,
+            55.51062827075202,
+            68.90205041101085
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 36576 pixels\u00b2"
+          ],
+          "num_triangles": 2
+        }
+      }
+    },
+    {
+      "original": "capture_20260305_174400.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_174418",
+      "source": "camera",
+      "details": {
+        "num_shapes": 16,
+        "vertex_counts": [
+          4,
+          8,
+          6,
+          6,
+          5,
+          5,
+          7,
+          6,
+          8,
+          4,
+          7,
+          7,
+          6,
+          6,
+          5,
+          7
+        ]
+      }
+    },
+    {
+      "original": "capture_20260305_174403.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_174418",
+      "source": "camera",
+      "details": {
+        "num_shapes": 17,
+        "vertex_counts": [
+          7,
+          5,
+          8,
+          8,
+          5,
+          10,
+          6,
+          10,
+          5,
+          12,
+          7,
+          11,
+          7,
+          10,
+          9,
+          11,
+          14
+        ]
+      }
+    },
+    {
+      "original": "capture_20260305_174406.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_174418",
+      "source": "camera",
+      "details": {
+        "num_triangles": 3,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Acute",
+          "Scalene Acute",
+          "Scalene Acute"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Acute",
+          "vertices": 3,
+          "area": 578.0,
+          "perimeter": 111.37290648215634,
+          "sides": [
+            35.17101079013795,
+            34.0,
+            42.20189569201838
+          ],
+          "angles": [
+            51.1533059224759,
+            75.17352002964434,
+            53.67317404787977
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 578 pixels\u00b2"
+          ],
+          "num_triangles": 3
+        }
+      }
+    },
+    {
+      "original": "capture_20260305_174409.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_174418",
+      "source": "camera",
+      "details": {
+        "num_shapes": 8,
+        "vertex_counts": [
+          7,
+          7,
+          6,
+          8,
+          7,
+          5,
+          6,
+          8
+        ]
+      }
+    },
+    {
+      "original": "capture_20260305_174411.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_174418",
+      "source": "camera",
+      "details": {
+        "num_shapes": 10,
+        "vertex_counts": [
+          8,
+          8,
+          10,
+          10,
+          7,
+          8,
+          9,
+          7,
+          8,
+          7
+        ]
+      }
+    },
+    {
+      "original": "capture_20260305_174414.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_174418",
+      "source": "camera",
+      "details": {
+        "num_shapes": 18,
+        "vertex_counts": [
+          6,
+          9,
+          6,
+          4,
+          10,
+          8,
+          10,
+          10,
+          9,
+          12,
+          8,
+          6,
+          9,
+          7,
+          9,
+          10,
+          9,
+          7
+        ]
+      }
+    },
+    {
+      "original": "capture_20260305_174416.jpg",
+      "label": "not_triangle",
+      "confidence": 0.0,
+      "timestamp": "20260305_174418",
+      "source": "camera",
+      "details": {
+        "num_shapes": 14,
+        "vertex_counts": [
+          7,
+          5,
+          6,
+          12,
+          7,
+          7,
+          6,
+          5,
+          4,
+          6,
+          8,
+          6,
+          7,
+          11
+        ]
+      }
+    },
+    {
+      "original": "capture_20260305_174417.jpg",
+      "label": "triangle",
+      "confidence": 1.0,
+      "timestamp": "20260305_174418",
+      "source": "camera",
+      "details": {
+        "num_triangles": 1,
+        "best_confidence": 1.0,
+        "triangle_types": [
+          "Scalene Acute"
+        ],
+        "validation": {
+          "confidence": 1.0,
+          "type": "Scalene Acute",
+          "vertices": 3,
+          "area": 24911.0,
+          "perimeter": 723.1730009729703,
+          "sides": [
+            260.155722597063,
+            231.00865784641059,
+            232.0086205294967
+          ],
+          "angles": [
+            55.632767438451154,
+            55.99712565057527,
+            68.37010691097358
+          ],
+          "rules_passed": [
+            "\u2713 Exactly 3 vertices",
+            "\u2713 Triangle inequality satisfied",
+            "\u2713 Area = 24911 pixels\u00b2"
+          ],
+          "num_triangles": 1
+        }
+      }
+    }
+  ]
+}
